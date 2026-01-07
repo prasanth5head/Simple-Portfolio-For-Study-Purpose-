@@ -1,0 +1,373 @@
+body {
+    background-color: black;
+    color: white;
+}
+.top{
+    display: flex;
+}
+.Heading {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 40px;
+    text-align: center;
+    color: yellow;
+    background-color: darkblue;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 200px;
+}
+.MYPIC {
+    border: 10px solid white;
+    padding: 20px;
+    margin: 10px;
+    background-color: gray;
+    border-radius: 50px;
+}
+.PersonalDetails {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    text-align: left;
+    background-color: darkgray;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+    width: 950px;
+    
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+.EDUCATION {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    text-align: left;
+    background-color: darkred;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.Hobbies {
+    font-family: 'Lucida Console', 'Courier New', monospace;
+    font-size: 16px;
+    text-align: left;
+    background-color: darkgreen;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.CONTACT {
+    font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+    font-size: 18px;
+    text-align: left;
+    background-color: darkorange;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.SOCIALMEDIA {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    font-size: 16px;
+    text-align: left;
+    background-color: purple;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.Skills {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-size: 18px;
+    text-align: left;
+    background-color: navy;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.FAMILY {
+    font-family: 'Impact', Charcoal, sans-serif;
+    font-size: 16px;
+    text-align: left;
+    background-color: maroon;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.Achivements {
+    font-family: 'Trebuchet MS', Helvetica, sans-serif;
+    font-size: 18px;
+    text-align: left;
+    background-color: teal;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.RESUME {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+    text-align: left;
+    background-color: olive;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.GOALS {
+    font-family: 'Verdana', Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+    text-align: left;
+    background-color: sienna;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.DREAMS {
+    font-family: 'Georgia', serif;
+    font-size: 16px;
+    text-align: left;
+    background-color: slateblue;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.MOTIVATION {
+    font-family: 'Lucida Sans Unicode', 'Lucida Grande', sans-serif;
+    font-size: 18px;
+    text-align: left;
+    background-color: darkslategray;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.FUTUREPLANS {
+    font-family: 'Palatino', 'Palatino Linotype', 'Palatino LT STD', 'Book Antiqua', serif;
+    font-size: 16px;
+    text-align: left;
+    background-color: darkcyan;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.LEISURE {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    font-size: 18px;
+    text-align: left;
+    background-color: darkmagenta;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.TRAVEL {
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    text-align: left;
+    background-color: darkgoldenrod;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.VALUES {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    text-align: left;
+    background-color: darkolivegreen;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.ASPIRATIONS {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+    text-align: left;
+    background-color: darkslateblue;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.CULTURE {
+    font-family: 'Georgia', serif;
+    font-size: 18px;    
+    text-align: left;
+    background-color: darkturquoise;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.TRADITIONS {
+    font-family: 'Verdana', Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    text-align: left;
+    background-color: darkviolet;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.LIFESTYLE {
+    font-family: 'Lucida Console', 'Courier New', monospace;
+    font-size: 18px;
+    text-align: left;
+    background-color: darkseagreen;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.HABITS {
+    font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+    font-size: 16px;
+    text-align: left;
+    background-color: darkkhaki;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.PERSONALITY {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    font-size: 18px;
+    text-align: left;
+    background-color: darkorchid;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.INTERESTS {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-size: 16px;
+    text-align: left;
+    background-color: darksalmon;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.FRIENDS {
+    font-family: 'Impact', Charcoal, sans-serif;
+    font-size: 18px;
+    text-align: left;
+    background-color: darkslategray;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.SOCIALLIFE {
+    font-family: 'Trebuchet MS', Helvetica, sans-serif; 
+    font-size: 16px;
+    text-align: left;
+    background-color: darkturquoise;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.MEMORIES {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    text-align: left;
+    background-color: darkgoldenrod;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.VOLUNTEERING {
+    font-family: 'Verdana', Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    text-align: left;
+    background-color: darkolivegreen;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.TECHNOLOGY {
+    font-family: 'Georgia', serif;
+    font-size: 18px;
+    text-align: left;
+    background-color: darkslateblue;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.CREATIVITY {
+    font-family: 'Lucida Sans Unicode', 'Lucida Grande', sans-serif;
+    font-size: 16px;
+    text-align: left;
+    background-color: darkmagenta;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.HEALTH {
+    font-family: 'Palatino', 'Palatino Linotype', 'Palatino LT STD', 'Book Antiqua', serif;
+    font-size: 18px;
+    text-align: left;
+    background-color: darkcyan;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.ENVIONMENT {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    font-size: 16px;
+    text-align: left;
+    background-color: darkgreen;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.CLOSING {
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+    text-align: left;
+    background-color: darkred;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.url {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    text-align: left;
+    background-color: darkgray;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.THANKS {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    text-align: left;
+    background-color: darkblue;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 50px;
+}
